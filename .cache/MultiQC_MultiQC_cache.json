@@ -15183,6 +15183,46 @@
       "closed_at": null,
       "state": "open",
       "is_pr": false
+    },
+    {
+      "number": 3762,
+      "title": "Auto-generate `anchor` keys",
+      "created_at": "2026-11-27 22:50:00+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": false
+    },
+    {
+      "number": 3754,
+      "title": "New module: DEXSeq",
+      "created_at": "2026-11-25 12:51:25+00:00",
+      "closed_at": "2026-11-25 13:31:42+00:00",
+      "state": "closed",
+      "is_pr": false
+    },
+    {
+      "number": 3752,
+      "title": "New module: LeafCutter",
+      "created_at": "2026-11-25 12:41:49+00:00",
+      "closed_at": "2026-11-25 13:39:57+00:00",
+      "state": "closed",
+      "is_pr": false
+    },
+    {
+      "number": 3750,
+      "title": "New module: SUPPA2",
+      "created_at": "2026-11-25 12:37:18+00:00",
+      "closed_at": "2026-11-25 13:39:48+00:00",
+      "state": "closed",
+      "is_pr": false
+    },
+    {
+      "number": 3748,
+      "title": "New module: rMATS",
+      "created_at": "2026-11-25 12:30:36+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": false
     }
   ],
   "prs": [
@@ -29913,7 +29953,151 @@
       "closed_at": null,
       "state": "open",
       "is_pr": true
+    },
+    {
+      "number": 3766,
+      "title": "fix: restore FastQC sequence content from parquet",
+      "created_at": "2026-11-28 20:13:31+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3765,
+      "title": "Clarify table colour scale limits and bar widths",
+      "created_at": "2026-11-28 20:13:23+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3764,
+      "title": "fastp: use a percent for the top overrepresented sequences",
+      "created_at": "2026-11-28 04:16:55+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3763,
+      "title": "Fix OSError at exit with --export on Python 3.14 when TMPDIR is on NFS",
+      "created_at": "2026-11-27 23:43:48+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3761,
+      "title": "Mosdepth: exclude depth-0 row before filtering contigs and collecting XY coverage",
+      "created_at": "2026-11-27 07:41:50+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3760,
+      "title": "Bcftools: include nMissing in Sites per sample plot",
+      "created_at": "2026-11-27 00:45:22+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3759,
+      "title": "Kraken: fix ZeroDivisionError on species rows with zero distinct minimizers",
+      "created_at": "2026-11-26 22:53:18+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3758,
+      "title": "Add a wide-per-table parquet format",
+      "created_at": "2026-11-26 17:09:57+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3757,
+      "title": "Fix wide parquet dropping late columns and leaking values between table sections",
+      "created_at": "2026-11-26 15:20:26+00:00",
+      "closed_at": "2026-11-26 15:21:29+00:00",
+      "state": "closed",
+      "is_pr": true
+    },
+    {
+      "number": 3756,
+      "title": "AI summaries: follow-ups for Seqera AI",
+      "created_at": "2026-11-26 14:35:13+00:00",
+      "closed_at": "2026-11-26 14:36:25+00:00",
+      "state": "closed",
+      "is_pr": true
+    },
+    {
+      "number": 3755,
+      "title": "New module: DEXSeq",
+      "created_at": "2026-11-25 12:51:35+00:00",
+      "closed_at": "2026-11-25 13:31:36+00:00",
+      "state": "closed",
+      "is_pr": true
+    },
+    {
+      "number": 3753,
+      "title": "New module: LeafCutter",
+      "created_at": "2026-11-25 12:41:58+00:00",
+      "closed_at": "2026-11-25 13:39:51+00:00",
+      "state": "closed",
+      "is_pr": true
+    },
+    {
+      "number": 3751,
+      "title": "New module: SUPPA2",
+      "created_at": "2026-11-25 12:37:28+00:00",
+      "closed_at": "2026-11-25 13:39:42+00:00",
+      "state": "closed",
+      "is_pr": true
+    },
+    {
+      "number": 3749,
+      "title": "New module: rMATS",
+      "created_at": "2026-11-25 12:31:03+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3747,
+      "title": "CCS: support --hd-finder and v8 reports",
+      "created_at": "2026-11-24 23:52:30+00:00",
+      "closed_at": "2026-11-25 00:27:23+00:00",
+      "state": "closed",
+      "is_pr": true
+    },
+    {
+      "number": 3746,
+      "title": "Update Seqera logo colours",
+      "created_at": "2026-11-24 13:19:37+00:00",
+      "closed_at": "2026-11-24 13:20:49+00:00",
+      "state": "closed",
+      "is_pr": true
+    },
+    {
+      "number": 3745,
+      "title": "New module: pmdshodh",
+      "created_at": "2026-11-24 13:08:40+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3744,
+      "title": "Regenerate config schema docs and wizard",
+      "created_at": "2026-11-23 13:36:11+00:00",
+      "closed_at": "2026-11-23 13:36:35+00:00",
+      "state": "closed",
+      "is_pr": true
     }
   ],
-  "last_updated": "2026-11-22T09:05:25.634219"
+  "last_updated": "2026-11-29T09:40:50.561217"
 }
