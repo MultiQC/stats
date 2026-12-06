@@ -15223,6 +15223,38 @@
       "closed_at": null,
       "state": "open",
       "is_pr": false
+    },
+    {
+      "number": 3793,
+      "title": "mutliqc in nf-core pipelines",
+      "created_at": "2026-12-05 08:37:45+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": false
+    },
+    {
+      "number": 3791,
+      "title": "Filtering samples by name crashes violin plots when show_points = true and show_only_outliers = true",
+      "created_at": "2026-12-04 07:21:42+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": false
+    },
+    {
+      "number": 3789,
+      "title": "ccnv module",
+      "created_at": "2026-12-03 09:11:25+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": false
+    },
+    {
+      "number": 3768,
+      "title": "New module: Haplogrep 3",
+      "created_at": "2026-11-30 01:47:12+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": false
     }
   ],
   "prs": [
@@ -30097,7 +30129,231 @@
       "closed_at": "2026-11-23 13:36:35+00:00",
       "state": "closed",
       "is_pr": true
+    },
+    {
+      "number": 3798,
+      "title": "Bowtie2: build plot ids from the module anchor",
+      "created_at": "2026-12-06 09:34:41+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3797,
+      "title": "chore(deps-dev): bump dompurify from 3.4.17 to 3.5.0 in /multiqc/templates/default",
+      "created_at": "2026-12-06 01:43:05+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3796,
+      "title": "Add per-module General Statistics column exclusion",
+      "created_at": "2026-12-06 01:03:50+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3795,
+      "title": "Document rendering multiple templates from saved report data",
+      "created_at": "2026-12-06 00:54:20+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3794,
+      "title": "Document custom-content formats by plot and output type",
+      "created_at": "2026-12-06 00:44:51+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3792,
+      "title": "Allow users to exclude specific sample-name cleaning rules",
+      "created_at": "2026-12-04 20:01:21+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3790,
+      "title": "Stop module_order overrides leaking between runs",
+      "created_at": "2026-12-03 09:29:31+00:00",
+      "closed_at": "2026-12-03 14:16:19+00:00",
+      "state": "closed",
+      "is_pr": true
+    },
+    {
+      "number": 3788,
+      "title": "Fix setuptools build warnings",
+      "created_at": "2026-12-03 08:49:31+00:00",
+      "closed_at": "2026-12-03 14:17:04+00:00",
+      "state": "closed",
+      "is_pr": true
+    },
+    {
+      "number": 3787,
+      "title": "Samtools: fix markdup text parser when the command line has a colon",
+      "created_at": "2026-12-03 02:01:25+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3786,
+      "title": "Order modules loaded from parquet by top_modules / module_order",
+      "created_at": "2026-12-02 16:15:59+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3785,
+      "title": "Cell Ranger: support multi 10.1 web summaries",
+      "created_at": "2026-12-02 15:47:12+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3784,
+      "title": "chore(deps-dev): bump terser from 5.51.2 to 5.51.4 in /multiqc/templates/default",
+      "created_at": "2026-12-02 14:26:56+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3783,
+      "title": "fgumi tests: stop fgumi_config leaking between tests",
+      "created_at": "2026-12-02 14:20:44+00:00",
+      "closed_at": "2026-12-02 14:22:33+00:00",
+      "state": "closed",
+      "is_pr": true
+    },
+    {
+      "number": 3782,
+      "title": "New module: ccnv",
+      "created_at": "2026-12-02 10:26:29+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3781,
+      "title": "HISAT2: keep the mate counts in get_module_data for paired-end samples",
+      "created_at": "2026-12-02 06:59:46+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3780,
+      "title": "deepTools: show the below-MAPQ percentage in the read filtering table",
+      "created_at": "2026-12-02 06:59:22+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3779,
+      "title": "Qualimap BamQC: plot insert size fractions of each sample",
+      "created_at": "2026-12-02 06:58:57+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3778,
+      "title": "deepTools: keep the decimals in fragment and read length statistics",
+      "created_at": "2026-12-02 06:58:39+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3777,
+      "title": "Add .agents symlink to .claude",
+      "created_at": "2026-12-01 19:47:40+00:00",
+      "closed_at": "2026-12-01 21:08:46+00:00",
+      "state": "closed",
+      "is_pr": true
+    },
+    {
+      "number": 3776,
+      "title": "STAR: use the exact unmapped read counts when the log has them",
+      "created_at": "2026-12-01 17:59:49+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3775,
+      "title": "Bcftools: keep known and novel sets separate with --split-by-ID",
+      "created_at": "2026-12-01 17:59:38+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3774,
+      "title": "Picard RrbsSummaryMetrics: plot the non-CpG converted base count",
+      "created_at": "2026-12-01 17:59:29+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3773,
+      "title": "Keep node_modules and caches out of the built package",
+      "created_at": "2026-12-01 14:43:58+00:00",
+      "closed_at": "2026-12-02 14:13:36+00:00",
+      "state": "closed",
+      "is_pr": true
+    },
+    {
+      "number": 3772,
+      "title": "Cutadapt: sum all error bins in JSON trimmed-length histograms",
+      "created_at": "2026-12-01 14:21:46+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3771,
+      "title": "Picard MarkDuplicates: combine all libraries when a histogram follows",
+      "created_at": "2026-12-01 13:13:11+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3770,
+      "title": "fastp: fix overrepresented sequence counts and percentages",
+      "created_at": "2026-12-01 00:13:48+00:00",
+      "closed_at": "2026-12-01 08:36:19+00:00",
+      "state": "closed",
+      "is_pr": true
+    },
+    {
+      "number": 3769,
+      "title": "New module: Haplogrep3",
+      "created_at": "2026-11-30 02:11:04+00:00",
+      "closed_at": null,
+      "state": "open",
+      "is_pr": true
+    },
+    {
+      "number": 3767,
+      "title": "ngsderive: read v4 percentages without scaling them again",
+      "created_at": "2026-11-30 01:35:19+00:00",
+      "closed_at": "2026-12-01 00:29:18+00:00",
+      "state": "closed",
+      "is_pr": true
     }
   ],
-  "last_updated": "2026-11-29T09:40:50.561217"
+  "last_updated": "2026-12-06T09:42:07.052331"
 }
